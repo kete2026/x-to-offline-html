@@ -1,0 +1,152 @@
+/* Optional themes; warm is the built-in default in template.css. */
+
+/* 杂志编辑：衬线标题、方角纸感、章节顶线与首字下沉 */
+body[data-theme="editorial"] {
+  --bg: #F3EFE6;
+  --paper: #FFFEFB;
+  --paper-soft: #F9F6EF;
+  --ink: #2F2A25;
+  --muted: #776E64;
+  --accent: #8A3F2B;
+  --accent-soft: #F3EAE0;
+  --gold: #A67C3D;
+  --line: #DED5C6;
+  --code-bg: #F6F2EA;
+  --code-bar-bg: #ECE4D8;
+  --code-ink: #3E342C;
+  --strong-ink: #6F2F20;
+  --quote-ink: #5F4F43;
+  --shadow: 0 10px 36px rgba(60, 45, 30, .05);
+  --font-body: var(--font-serif);
+  --font-head: var(--font-serif);
+  --body-size: 17px;
+  --body-leading: 2.0;
+  --layout-max: 1240px;
+  --toc-width: 210px;
+  --layout-gap: 52px;
+  --article-pad: 58px 74px 70px;
+  --radius: 2px;
+  --radius-sm: 2px;
+  --h1-size: clamp(32px, 4vw, 46px);
+  --h2-size: 26px;
+  --h3-size: 19px;
+}
+body[data-theme="editorial"] h1 { letter-spacing: .015em; }
+body[data-theme="editorial"] p { letter-spacing: .02em; }
+body[data-theme="editorial"] .kicker { letter-spacing: .22em; text-transform: uppercase; }
+body[data-theme="editorial"] .lead {
+  background: transparent; border-left: 0;
+  border-top: 2px solid var(--gold); border-bottom: 1px solid var(--line);
+  padding: 20px 0; font-family: var(--font-head); font-size: 18px;
+}
+body[data-theme="editorial"] .lead p:first-child::first-letter {
+  font-size: 2.5em; float: left; line-height: 1; padding: 4px 10px 0 0;
+  color: var(--accent); font-family: var(--font-head); font-weight: 700;
+}
+body[data-theme="editorial"] h2 {
+  border-bottom: 0; border-top: 2px solid var(--ink);
+  padding: 16px 0 8px; margin-top: 56px; gap: 16px;
+}
+body[data-theme="editorial"] .sec-no {
+  background: none; font-family: Georgia, serif; font-size: 26px;
+  color: var(--gold); padding: 0 14px 0 0; border-right: 1px solid var(--line);
+  border-radius: 0;
+}
+body[data-theme="editorial"] .prompt-box {
+  border-left: 0; border-top: 3px solid var(--accent); border-radius: 0;
+}
+body[data-theme="editorial"] blockquote {
+  background: transparent; border-left: 2px solid var(--gold);
+  font-family: var(--font-head); font-size: 17px; padding-left: 22px;
+}
+
+/* 卡片网格：冷灰蓝底、圆角白卡、章节标题条与自适应问题网格 */
+body[data-theme="cards"] {
+  --bg: #EDF1F7;
+  --paper: #FFFFFF;
+  --paper-soft: #F5F8FC;
+  --ink: #263444;
+  --muted: #66768A;
+  --accent: #2C5B8C;
+  --accent-soft: #E6F0FA;
+  --gold: #1E8E7E;
+  --line: #D8E2EE;
+  --code-bg: #F3F7FC;
+  --code-bar-bg: #E5EEF8;
+  --code-ink: #243447;
+  --strong-ink: #1D4A75;
+  --quote-ink: #3B556E;
+  --topbar-bg: rgba(255, 255, 255, .92);
+  --shadow: 0 8px 30px rgba(35, 65, 100, .08);
+  --layout-max: 1220px;
+  --toc-width: 232px;
+  --layout-gap: 32px;
+  --font-body: var(--font-sans);
+  --font-head: var(--font-sans);
+  --body-size: 16px;
+  --body-leading: 1.85;
+  --article-pad: 40px 46px 54px;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --h1-size: clamp(27px, 3.2vw, 36px);
+  --h2-size: 21px;
+  --h3-size: 17px;
+}
+body[data-theme="cards"] h2 { letter-spacing: .02em; }
+body[data-theme="cards"] a { border-bottom-color: rgba(44, 91, 140, .3); }
+body[data-theme="cards"] h2 {
+  background: linear-gradient(135deg, #2C5B8C, #3D7BB0);
+  color: #FFFFFF; border: 0; border-radius: 12px;
+  padding: 12px 18px; margin: 42px 0 22px; gap: 12px;
+}
+body[data-theme="cards"] h2 .sec-no {
+  background: rgba(255, 255, 255, .2); color: #FFFFFF;
+  border-radius: 999px; padding: 3px 12px;
+}
+body[data-theme="cards"] h3 {
+  background: var(--accent-soft); border-left: 0; border-radius: 8px;
+  padding: 8px 14px;
+}
+body[data-theme="cards"] .prompt-box,
+body[data-theme="cards"] .proj-card,
+body[data-theme="cards"] .article-figure,
+body[data-theme="cards"] blockquote,
+body[data-theme="cards"] .quote-tweet,
+body[data-theme="cards"] .dialogue,
+body[data-theme="cards"] .flow-line { box-shadow: 0 3px 14px rgba(35, 65, 100, .06); }
+body[data-theme="cards"] .question-list {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px;
+}
+body[data-theme="cards"] .question-list li { margin-bottom: 0; border-radius: 10px; }
+body[data-theme="cards"] .lead { border-radius: 12px; }
+
+/* 深色夜读：低对比暖白字、琥珀强调、深色卡片 */
+body[data-theme="night"] {
+  --bg: #12151B;
+  --paper: #1A1F28;
+  --paper-soft: #202632;
+  --ink: #E4E0D8;
+  --muted: #9AA3B2;
+  --accent: #E0A86A;
+  --accent-soft: #2B2730;
+  --gold: #C69A5C;
+  --line: #303845;
+  --code-bg: #141922;
+  --code-bar-bg: #222A36;
+  --code-ink: #D6DCE6;
+  --strong-ink: #F0C48C;
+  --quote-ink: #C9C4BC;
+  --topbar-bg: rgba(26, 31, 40, .92);
+  --shadow: 0 4px 24px rgba(0, 0, 0, .35);
+  --font-body: var(--font-sans);
+  --font-head: var(--font-sans);
+  --body-size: 17px;
+  --body-leading: 1.95;
+  --h1-size: clamp(28px, 3.4vw, 40px);
+  --h2-size: 23px;
+  --h3-size: 18px;
+}
+body[data-theme="night"] { font-weight: 400; }
+body[data-theme="night"] a { border-bottom-color: rgba(224, 168, 106, .35); }
+body[data-theme="night"] .copy-btn { background: var(--paper-soft); }
+body[data-theme="night"] .menu-btn { color: var(--accent); }
