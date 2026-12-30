@@ -78,6 +78,23 @@ Produce one `.html` file that opens offline with all images embedded as base64, 
 - Keep the visual system defined in `assets/template.css`, `assets/themes.css`, and `assets/template.js`; theme overrides must preserve sidebar TOC, progress bar, prompt copy buttons, lightbox zoom, and light print styles. Default builds use system font stacks only; `--embed-fonts` may embed subsets of the bundled SIL OFL 1.1 fonts with the copyright/license notice preserved. Never embed proprietary OS fonts (DengXian, Microsoft YaHei, SimSun). Keep CJK/Latin and monospace separation aligned between HTML and `export_word.py`. Add only section-specific rules when a post needs them.
 - Generated files contain third-party article text and images. Limit personal use; obtain the author's permission before publishing or commercial redistribution.
 
+## 免责声明与使用约束
+
+`x-to-offline-html` 仅提供 X/Twitter 内容的取文、离线排版、字体子集化及 Word/PDF 导出等技术服务。使用者在使用本技能及其生成物时，须遵守中华人民共和国法律法规与相关平台服务条款，并自行承担相应法律责任。
+
+### 明确禁止的行为
+
+1. **不得侵权**：本技能取回并整理的正文、配图、提示词与代码，其著作权及其他合法权益归原权利人所有。未经权利人许可，不得将生成物用于公开传播、商用、再分发、篡改署名或去除权利管理信息；个人离线阅读之外的用途均须事先取得授权。内置字体依据 SIL OFL 1.1 授权提供，不得单独再分发字体文件，亦不得移除文件内的版权与许可声明。
+2. **不得损害国家安全**：不得利用本技能制作、整理或传播涉及国家秘密、危害国家安全、破坏国家统一、泄露敏感信息的内容。
+3. **不得造谣**：不得利用本技能编造、篡改、断章取义或扩散虚假信息，不得借此生成误导性材料损害他人合法权益或扰乱社会秩序。
+4. **不得损害国家利益**：不得利用本技能从事损害国家利益、社会公共利益的内容加工与传播活动。
+
+### 责任界定
+
+生成物中的观点与事实由内容原作者负责；对原文进行截取、整理、再加工或对外传播所产生的内容责任，由使用者承担。本技能按现状提供，不对第三方接口（fxtwitter、图片代理）的可用性、原文真实性及生成物的适用性作保证。
+
+本声明与现行法律法规不一致的，以法律法规为准。
+
 ## Dependencies and failure handling
 
 - Python 3.9+ and `curl` on PATH. `--embed-fonts` additionally requires `fontTools` with `brotli` (`python -m pip install fonttools brotli`). If unavailable, report the failure rather than silently falling back to system fonts.
